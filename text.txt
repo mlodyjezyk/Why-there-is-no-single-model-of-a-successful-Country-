@@ -1,0 +1,209 @@
+Ask ten people about which country represents the frontier of modern development, and you will receive several defensible answers. One may point to Singapore for administrative capacity, personal security, and infrastructure. Another may choose Denmark or the Netherlands for social protection, spatial planning, and public services. A third may select the United  States for technological dynamism, deep capital markets, and frontier research institutions. Others may place greater weight on political competition, civic freedoms, or environmental resilience.
+
+These answers do not contradict one another. They reflect different judgments about what a successful country should achieve.
+
+That distinction is the starting point for this essay’s argument: there is no single model of a successful country because success is not one outcome, and the dimensions of success cannot always be maximized at the same time. Countries may learn from one another, and some institutions travel well. But comparison cannot produce a universal ranking or blueprint without making choices about values, trade-offs, and context.
+
+The question is not simply which country is best. It is what we mean by “best,” which institutions produce the outcomes we care about, and whether those institutions can work in a different setting.
+
+Comparative political economy helps separate three tasks: measuring outcomes, identifying the institutions and processes that produce them, and deciding which outcomes matter most. Confusing these tasks can turn a reasonable policy debate into an incoherent one.
+
+1. Deconstructing Success: The Limits of Scalar Aggregation
+
+GDP per capita is an indispensable measure of economic output and material capacity. But it is not a comprehensive measure of social welfare. GDP records the value of production over a period; it does not, by itself, tell us how income is distributed, how much leisure people have, whether healthcare is accessible, how secure their housing is, or whether natural assets are being depleted. GDP per capita can rise even when median incomes stagnate or environmental costs accumulate.
+
+This is one of the central concerns of the OECD’s work on measuring well-being. The High-Level Expert Group co-chaired by Joseph Stiglitz, Jean-Paul Fitoussi, and Martine Durand argued that statistics influence policy priorities. Their Beyond GDP work calls for measures that distinguish people’s current well-being from the resources and conditions needed to sustain well-being over time.
+
+The OECD’s How’s Life? 2024 puts that approach into practice across more than 80 indicators covering current well-being, inequalities, and resources for future well-being. It identifies warning signs in areas including health, subjective well-being, and social connectedness, even as some economic measures have proved resilient. A dashboard can make these differences visible in a way that a single headline figure cannot. OECD, How’s Life? 2024
+
+Charles Jones and Peter Klenow offer one way to formalize the gap between output and welfare. Their 2016 American Economic Review paper develops a consumption-equivalent measure that combines consumption, leisure, mortality, and inequality. GDP per capita and their welfare measure are highly correlated, but the differences can still be substantial. In their estimates, Western Europe looks considerably closer to the United States when these other dimensions are included; mortality is the largest contributor to the differences, while leisure and inequality also matter. Jones and Klenow, “Beyond GDP? Welfare across Countries and Time”
+
+Consider two economies. Economy A produces more output per worker but has higher mortality, less leisure, and greater income inequality. Economy B produces less aggregate output but has longer life expectancy, extensive public transport, and a more compressed income distribution. Economic data can describe the differences between them. It cannot establish which is better without assumptions about how those outcomes should be valued.
+
+This is not a defect in the data. It is a limit of what measurement alone can tell us. A ranking needs a rule for weighing prosperity against leisure, longevity against other goods, and equality against the benefits or costs of different economic arrangements. Once those weights are made explicit, countries can be compared under them. But the ranking then answers a conditional question: which country performs best under these priorities?
+
+2. Measuring Progress vs. Defining It: Sen’s Capabilities and the Weighting of Outcomes
+
+Better measurement does not resolve the normative question. In Development as Freedom (1999), Amartya Sen shifted attention from the quantity of goods people possess to their capabilities: the substantive freedoms they have to lead lives they have reason to value. Income is important as a means, but it is not the only condition shaping opportunity. Two people with similar purchasing power may face very different choices because of differences in health, disability access, environmental exposure, safety, or institutional treatment.
+
+The capabilities approach does not eliminate trade-offs. It helps reveal them. Societies may disagree about how much priority to give participatory rights relative to decision-making speed, or broad risk-sharing relative to private accumulation. These disagreements are not necessarily measurement errors. They can reflect genuine differences in values and political priorities.
+
+Composite rankings, including the Human Development Index and competitiveness indices, can be useful summaries. But their results depend on choices that deserve to be made visible:
+
+
+
+
+
+Indicator selection: Which outcomes are included, and which are left out?
+
+
+
+Normalization: How are different scales and distributions converted into comparable scores?
+
+
+
+Weighting: How much importance is assigned to income, longevity, rights, security, or other outcomes?
+
+A transparent dashboard, accompanied by explicit weights and sensitivity analysis, is often more informative than a single league table. If the ranking changes substantially when the weights change, that is useful information: it shows that the result depends on the priorities built into the index.
+
+The absence of one uncontested ranking does not make comparison impossible. It means that a comparison should state what it values. Different answers can be reasoned and evidence-based while still producing different rankings.
+
+3. State Capacity: Infrastructural Power and Despotic Power
+
+Capital reserves and good intentions do not automatically produce public outcomes. Governments need institutions that can turn decisions into action.
+
+Michael Mann’s distinction between infrastructural and despotic power helps clarify what state capacity can mean. Infrastructural power is a state’s ability to implement decisions across its territory and through society: to administer public services, enforce rules, and coordinate action. Despotic power is the ability of state elites to make decisions without routine negotiation with civil society.
+
+These are distinct dimensions. A state can have substantial capacity to deliver public goods while facing strong democratic constraints. It can also wield extensive coercive power while remaining ineffective at providing services or implementing policy. High capacity does not by itself tell us whose interests the state serves, or how it is held accountable.
+
+In The Narrow Corridor (2019), Daron Acemoglu and James Robinson describe liberty as depending on an ongoing balance between state capacity and social mobilization. A state that is too weak may be unable to protect people or provide public goods. A state that is powerful but insufficiently constrained may use that power coercively. Their “Shackled Leviathan” is a way to describe the difficult balance between an effective state and an organized society capable of holding it to account.
+
+This helps explain why “strong state” is not a complete development model. State capacity can support public health, infrastructure, and rule enforcement. The political and legal arrangements around that capacity shape how it is used and who benefits.
+
+Comparative analysis should therefore ask: What can the state actually implement? Whose interests does it serve? What institutions and social forces constrain its power?
+
+4. Technocratic Precision and Political Constraint: Singapore and China
+
+Singapore and China illustrate why success along one dimension does not settle the broader question of development.
+
+Singapore combines strong administrative and infrastructural capacity with limited political competition. In the Heritage Foundation’s 2026 Index of Economic Freedom, Singapore ranks first with a score of 84.4. Freedom House’s 2026 report classifies it as “Partly Free,” with a score of 48 out of 100, citing constraints on opposition parties and on freedoms of expression, assembly, and association. These measures describe different things: one evaluates economic freedoms under its own framework, while the other assesses political rights and civil liberties. They should not be treated as components of a single scale. Heritage Foundation · Freedom House
+
+Singapore’s income statistics also show why the year and measure matter. In 2024, the Gini coefficient for household employment income per household member was 0.435 before government transfers and taxes, and 0.364 after them. The figures for 2023 were 0.433 and 0.371, respectively. These are measures of income inequality before and after taxes and transfers; they do not capture every dimension of wealth or housing inequality. Singapore Department of Statistics, 2024 figures
+
+Any assessment of Singapore should also account for its particular setting. It is a small, densely populated city-state with a distinctive political and economic history. Its administrative performance and business environment cannot be separated from those conditions, or from the limits placed on political contestation and collective bargaining.
+
+China represents a different institutional arrangement. Chenggang Xu’s analysis describes China as a “regionally decentralized authoritarian” system: the central government retains control over personnel appointments, while subnational governments play a major role in economic activity and policy implementation. Regional governments have initiated, negotiated, implemented, and sometimes resisted reforms. Xu uses this arrangement to explain both the dynamism of reform and some of its serious institutional problems. Xu, “The Fundamental Institutions of China’s Reforms and Development”
+
+This framework helps explain how local competition and experimentation contributed to China’s growth. It also points to risks associated with that structure, including redundant investment, local fiscal pressures, and uneven enforcement. But the framework should be tied to a time period: the balance between local autonomy and central direction has changed, and a description of China’s earlier reform-era governance should not be assumed to capture every feature of the country today.
+
+Singapore and China therefore illustrate different combinations of administrative capacity, political control, economic organization, and social outcomes. Neither can be called a universal model simply because it performs strongly on selected measures.
+
+5. Transition Economics: Poland’s Convergence and the Dependent Market Critique
+
+National development paths are shaped by history, institutions, geography, and international economic integration.
+
+Poland is a major case of post-communist economic convergence. Eurostat’s preliminary estimate for 2025 puts Poland’s GDP per capita in purchasing power standards at roughly 80% of the EU average. This is a measure of output adjusted for price differences, not a complete measure of household welfare. It also remains a preliminary estimate. Eurostat, 2025 preliminary estimates
+
+In Europe’s Growth Champion, Marcin Piątkowski emphasizes institutional modernization, human-capital accumulation, macroeconomic management, and Poland’s avoidance of the oligarchic state capture seen in some other post-communist countries.
+
+A complementary literature asks what kind of capitalism emerged in Central Europe. Andreas Nölke and Arjan Vliegenthart describe the Visegrád countries as “dependent market economies,” emphasizing the role of foreign-owned firms and their integration into Western European production networks. Dorothee Bohle and Béla Greskovits examine the varied political and institutional arrangements of Europe’s periphery.
+
+This perspective raises several questions about Poland’s growth model:
+
+
+
+
+
+How much of manufacturing and export activity depends on foreign-owned firms?
+
+
+
+How much domestic value is created and retained in local firms?
+
+
+
+Are innovation and patent ownership keeping pace with production?
+
+
+
+Do the gains from growth reach different regions and groups of workers to a similar degree?
+
+These are empirical questions, not conclusions that can be established by GDP growth alone. Poland’s convergence is real; the extent of technological dependence, regional dualization, and domestic leverage should be assessed with specific evidence. The important point is that convergence in output does not, by itself, tell us who owns productive assets or where high-value research and decision-making take place.
+
+Poland thus complicates any simple account of national success. Rapid convergence can coexist with questions about domestic ownership, innovation, and regional distribution. Those questions do not erase the achievement; they show why one indicator cannot settle the assessment.
+
+6. Institutional Typologies: Varieties of Capitalism and Growth Regimes
+
+Market economies do not all organize production, social risk, and welfare in the same way.
+
+Gøsta Esping-Andersen’s The Three Worlds of Welfare Capitalism (1990) distinguished liberal, conservative-corporatist, and social-democratic welfare regimes. In broad terms, liberal systems rely more heavily on markets and targeted provision; conservative-corporatist systems often link benefits to employment and occupational status; and social-democratic systems put greater weight on universal provision and active labor-market policy. These are ideal types, not exact descriptions of every country in a category.
+
+More recent work examines how welfare institutions relate to growth strategies. In Growth and Welfare in Advanced Capitalist Economies (2021), Anke Hassel and Bruno Palier identify several growth regimes, including export-led and domestic-demand-led economies. They show how welfare systems and government policies interact with these growth strategies. Hassel and Palier, Growth and Welfare in Advanced Capitalist Economies
+
+This does not mean that every export-led economy follows the same path, or that demand-led economies depend only on credit and property. It does mean that a policy’s effects depend partly on the economic structure into which it is introduced. A retraining system designed around a large export-manufacturing sector, for example, may not produce the same results in an economy with a different mix of industries, labor institutions, and public finances.
+
+The lesson is not that policies cannot travel. It is that the institutions supporting them—and the economic functions they serve—need to travel with them or be adapted. Similar policy labels can conceal different arrangements, and different arrangements can sometimes produce similar outcomes.
+
+7. The Spatial Reality of Policy Transfer: Dutch Cycling Infrastructure
+
+Transport policy shows why observing a successful outcome is not enough to identify its cause.
+
+A city that sees high cycling rates may build new bike routes and hope to reproduce the result elsewhere. But the effect of a particular intervention depends on the existing transport network, land use, trip distances, parking costs, and other conditions.
+
+A 2024 study by Francisco Edson Macedo Filho, Huub Ploegmakers, Joost de Kruijf, and Dirk Bussche evaluated regional cycle highways in the Netherlands using a difference-in-differences design. The authors found an increase of approximately 10% in the probability of cycling for commuting trips highly exposed to the new infrastructure after its introduction. This is a change in the probability of choosing a bike for those trips; it is not a 10-percentage-point increase in the national cycling share. Macedo Filho et al., “Cycle highway effects”
+
+That finding is evidence that the infrastructure can affect travel choices in the studied setting. It does not show that the same intervention would produce the same effect in a sprawling, car-dependent metropolitan area. A transfer would need to consider how routes connect to homes, workplaces, transit, and other cycling infrastructure, as well as the cost and convenience of driving.
+
+Admiring a foreign outcome is a useful starting point. Identifying the conditions that produced it is what makes policy transfer more than imitation.
+
+The broader point applies beyond cycling. A policy is not just its visible component. It often depends on complementary institutions, infrastructure, and behavior. Importing one element without the conditions that make it effective can produce a different result—or little result at all.
+
+8. Trade-Offs, Constraints, and False Dichotomies
+
+Development policy involves real opportunity costs, but many supposed trade-offs depend on institutional design and time horizon.
+
+Some trade-offs often arise:
+
+
+
+
+
+Public resources: Given a fixed budget, spending more on one priority can leave fewer resources for another. But the relevant budget is not always fixed: taxes, borrowing, economic growth, and the long-term returns to investment can change it.
+
+
+
+Speed and safeguards: Environmental review, consultation, and labor protections can lengthen some projects or raise their costs. They can also reduce harm, improve project design, and lower the risk of later conflict or litigation. The net effect depends on the policy and the setting.
+
+
+
+Security and privacy: Some surveillance and policing practices can improve specific security outcomes while limiting privacy and other civil liberties. The size and distribution of those effects should be assessed rather than assumed.
+
+Other trade-offs are not inevitable:
+
+
+
+
+
+Redistribution and growth: Some forms of redistribution may support long-term productivity, for example by improving health, education, or access to skills. Other designs may have different effects. The question is which policies, financed how, and over what period.
+
+
+
+State capacity and social strength: An effective state need not require a weak society. Independent civic organizations, media, courts, and other institutions can constrain power while helping identify problems and improve public delivery.
+
+When assessing a reform across jurisdictions, four questions help keep the analysis grounded:
+
+
+
+
+
+Which outcomes is the reform likely to improve, and which might it worsen?
+
+
+
+Who benefits, who bears the costs, and where are those effects concentrated?
+
+
+
+Over what period should its results be assessed?
+
+
+
+Is the constraint inherent in the available resources and technology, or does it result from institutional design that could be changed?
+
+These questions do not produce one universal answer. They make the assumptions behind different answers easier to see and debate.
+
+Conclusion: Why There Is No Single Model of a Successful Country
+
+There is no single model of a successful country because countries are judged by several outcomes, and no single measure can decide how those outcomes should be weighed.
+
+Prosperity matters. So do health, security, freedom, leisure, equality, opportunity, and the ability of institutions to endure. A country can perform strongly in some areas and less well in others. A composite ranking can make those differences legible, but its ordering depends on the weights built into it. Change the weights, and the ranking may change.
+
+There is also no single institutional route to success. States differ in their histories, economic structures, political coalitions, geography, and administrative capacity. Institutions interact: a policy that works in one setting may rely on complementary rules, infrastructure, or public trust that are absent elsewhere. Transferring the policy without those supports may change its effects.
+
+This does not mean that every country must invent its own institutions from scratch. Comparisons can identify useful mechanisms, expose avoidable failures, and show which policies have worked under particular conditions. Some lessons travel widely. Others travel only when adapted. The task is to understand the mechanism and the conditions, rather than copy the visible form.
+
+International comparison can tell us how countries perform on specified measures. It can help explain the institutions and choices behind those results. It can test whether a policy is likely to work in another setting. What it cannot do by itself is decide which society has chosen the right priorities.
+
+The answer to the title is therefore not that countries are incomparable. They are comparable—but not reducible to one model or one uncontested definition of success. There is no universal blueprint because prosperity, freedom, security, and quality of life are distinct goals, their trade-offs depend on context, and societies have reason to value them differently.
+
+The most useful question is not “Which country should we copy?” It is: Which outcomes do we want to improve, what institutions can deliver them here, who will benefit, and what evidence would show that the change worked?
